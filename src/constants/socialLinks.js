@@ -6,7 +6,7 @@ import {
   FaLinkedin,
   FaStrava
 } from "react-icons/fa"
-import { SiTiktok } from "react-icons"
+import { SiTiktok } from "react-icons/si"
 
 const data = [
   {

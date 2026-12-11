@@ -9,8 +9,8 @@ import Seo from '../components/Seo'
 
 const IndexPage =  ({ data }) => {
   const {
-    allStrapiProjects: { nodes: projects },
-    allStrapiBlogs: {nodes: blogs}
+    allProjectsJson: { nodes: projects },
+    allBlogsJson: {nodes: blogs}
   } = data
 
   return (
@@ -29,7 +29,7 @@ const IndexPage =  ({ data }) => {
 
 export const query = graphql`
   {
-    allStrapiProjects(filter: { featured: { eq: true } }) {
+    allProjectsJson(filter: { featured: { eq: true } }) {
       nodes {
         description
         featured
@@ -50,7 +50,7 @@ export const query = graphql`
       totalCount
     }
 
-     allStrapiBlogs(sort: { fields: date, order: DESC }, limit: 3) {
+     allBlogsJson(sort: { date: DESC }, limit: 3) {
       nodes {
         slug
         content
@@ -61,9 +61,7 @@ export const query = graphql`
         category
         image {
           childImageSharp {
-            fluid {
-              ...GatsbyImageSharpFluid
-            }
+            gatsbyImageData(placeholder: BLURRED, layout: CONSTRAINED)
           }
         }
       }

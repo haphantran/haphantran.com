@@ -5,7 +5,7 @@ import Seo from '../components/Seo'
 
 const About = ({ data }) => {
   const {
-    strapiAbout: { title, image, info, stack },
+    aboutJson: { title, image, info, stack },
   } = data
   return (
     <>
@@ -30,7 +30,7 @@ const About = ({ data }) => {
 
 export const query = graphql`
   {
-    strapiAbout {
+    aboutJson {
       title
       info
       stack {

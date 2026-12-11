@@ -1,0 +1,44 @@
+[
+  {
+    "company": "CIBC",
+    "date": "May 2019 - Aug 2019, May 2020 - Pressent",
+    "desc": [
+      {
+        "id": "5ef2879c2066a0001775c42f",
+        "name": "Created business intelligence visualizations by using Tableau platform"
+      },
+      {
+        "id": "5ef2879c2066a0001775c430",
+        "name": "Consulted with business and created Tableau dashboards to improve business process"
+      },
+      {
+        "id": "5ef2879c2066a0001775c431",
+        "name": "Published customized interactive reports, report scheduling using Tableau server"
+      },
+      {
+        "id": "5ef2879c2066a0001775c432",
+        "name": "Created data pipeline using Alteryx to ingest, blend and analyze data"
+      }
+    ],
+    "position": "Application Developer"
+  },
+  {
+    "company": "Techcombank Vietnam",
+    "date": "Aug 2015 - Jul 2017",
+    "desc": [
+      {
+        "id": "5ef2877c2066a0001775c428",
+        "name": "Designed data analysis model to analyze monthly, quarterly performance with forecasting of more than 300 branches"
+      },
+      {
+        "id": "5ef2877c2066a0001775c429",
+        "name": "Automated report generation process using SQL, Excel and VBA and saved 10 man-hours per week"
+      },
+      {
+        "id": "5ef2877c2066a0001775c42a",
+        "name": "Developed Bad Debt Management Dashboard that helped reduce bank’s Bad Debt Ratio from 3.1% to 1.9% in 6 months"
+      }
+    ],
+    "position": "data analyst"
+  }
+]
