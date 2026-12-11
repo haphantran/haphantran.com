@@ -1,0 +1,41 @@
+[
+  {
+    "title": "about me",
+    "info": "I'm an I.T professional who focus on the field of Data Science and Business Intelligence. I'm Microsoft Certified Solutions Expert in Data Management and Analytics (T-SQL, SQL server admin, Data warehouse). I'm certified SAS Advanced Programmer with experience using SAS Enterprise Guide and SAS Enterprise Miner. In addition, I'm certified in Tableau and Alteryx. I obtained wide range of knowledge about development: Linux, Networking, Cloud technologies and Web technologies like React, MongoDB, Node.js, API.",
+    "stack": [
+      {
+        "id": "5ef288d72066a0001775c45d",
+        "title": "sas"
+      },
+      {
+        "id": "5ef288d72066a0001775c45e",
+        "title": "python"
+      },
+      {
+        "id": "5ef288d72066a0001775c45f",
+        "title": "tableau"
+      },
+      {
+        "id": "610213810704070017cbdadd",
+        "title": "PowerBI"
+      },
+      {
+        "id": "5ef288d72066a0001775c460",
+        "title": "alteryx"
+      },
+      {
+        "id": "5ef288d72066a0001775c461",
+        "title": "java"
+      },
+      {
+        "id": "5ef288d72066a0001775c462",
+        "title": "node.js"
+      },
+      {
+        "id": "5ef288d72066a0001775c464",
+        "title": "javascript"
+      }
+    ],
+    "image": "./images/about.png"
+  }
+]

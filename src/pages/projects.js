@@ -5,7 +5,7 @@ import Seo from "../components/Seo"
 
 const ProjectsPage = ({
   data: {
-    allStrapiProjects : { nodes: projects },
+    allProjectsJson : { nodes: projects },
   },
 }) => {
   return (
@@ -22,7 +22,7 @@ const ProjectsPage = ({
 
 export const query = graphql`
   {
-    allStrapiProjects {
+    allProjectsJson {
       nodes {
         description
         featured

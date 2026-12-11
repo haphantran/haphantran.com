@@ -6,7 +6,7 @@ exports.createPages = async ({ graphql, actions }) => {
   const blogPostTemplate = path.resolve(`src/templates/blog-template.js`)
   const result = await graphql(`
     {
-      blogs: allStrapiBlogs {
+      blogs: allBlogsJson {
         edges {
             node {
                 slug

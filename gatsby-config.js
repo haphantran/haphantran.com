@@ -28,15 +28,12 @@ module.exports = {
     },
     `gatsby-plugin-react-helmet`,
     {
-      resolve: `gatsby-source-strapi`,
+      resolve: `gatsby-source-filesystem`,
       options: {
-        apiURL: `https://haphantran-com-strapi-backend.herokuapp.com`,
-        queryLimit: 1000, // Default to 100
-        contentTypes: [`jobs`, `projects`, `blogs`],
-        //If using single types place them in this array.
-        singleTypes: [`about`],
-        // Possibility to login with a strapi user, when content types are not publically available (optional).
+        name: `data`,
+        path: `${__dirname}/src/data`,
       },
     },
+    `gatsby-transformer-json`,
   ],
 }

@@ -27,7 +27,7 @@ const BlogTemplate = ({ data }) => {
 
 export const query = graphql`
   query GetSingleBlog($slug: String) {
-    blog: strapiBlogs(slug: { eq: $slug }) {
+    blog: blogsJson(slug: { eq: $slug }) {
       title
       desc      
       content

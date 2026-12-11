@@ -6,7 +6,7 @@ import { Link } from "gatsby"
 
 const query = graphql`
   {
-    allStrapiJobs (sort: { fields: createdAt, order: DESC }) {
+    allJobsJson {
       nodes {
         company
         date
@@ -23,7 +23,7 @@ const query = graphql`
 const Jobs = () => {
   const data = useStaticQuery(query)
   const {
-    allStrapiJobs: { nodes: jobs },
+    allJobsJson: { nodes: jobs },
   } = data
   const [value, setValue] = React.useState(0)
   const { company, position, date, desc } = jobs[value]

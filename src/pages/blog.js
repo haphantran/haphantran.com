@@ -6,7 +6,7 @@ import Seo from '../components/Seo'
 
 const BlogPage = ({
   data: {
-    allStrapiBlogs: { nodes: blogs },
+    allBlogsJson: { nodes: blogs },
   },
 }) => {
   return (
@@ -21,7 +21,7 @@ const BlogPage = ({
 
 export const query = graphql`
   {
-    allStrapiBlogs(sort: {fields: date, order: DESC}) {
+    allBlogsJson(sort: { date: DESC }) {
       nodes {
         slug
         desc

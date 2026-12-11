@@ -1,0 +1,156 @@
+[
+  {
+    "description": "In this project, I use IMDB movie reivews sentiment classification (included in Keras) with 50,000 movie reviews that individually scored as positive (1) or negative (0). The dataset is divided into 25,000 reviews for training, 25,000 for testing. The outcome is to use our model to predict that a free form text from user input is a negative or positive comment/review.",
+    "featured": true,
+    "github": "https://github.com/haphantran/Sentiment-analysis-with-Python-using-Keras",
+    "id": "Projects_5ef2790fe8324a0017a8ed82",
+    "title": "Sentimental Analysis with movie reviews using Deep learning with Keras",
+    "url": "https://sentimentanalysiswithkeras-haphantran.notebooks.azure.com/j/notebooks/keerasnotebook.ipynb",
+    "stack": [
+      {
+        "id": "5ef27910e8324a0017a8ed83",
+        "title": "python"
+      },
+      {
+        "id": "5ef288352066a0001775c438",
+        "title": "deep learning"
+      },
+      {
+        "id": "5ef288352066a0001775c439",
+        "title": "keras"
+      },
+      {
+        "id": "5ef288352066a0001775c43a",
+        "title": "pandas"
+      },
+      {
+        "id": "5ef288352066a0001775c43b",
+        "title": "azure"
+      },
+      {
+        "id": "5ef288352066a0001775c43c",
+        "title": "cloud"
+      }
+    ],
+    "image": "./images/project-sentimental-analysis-with-movie-reviews-using-deep-learning.jpg"
+  },
+  {
+    "description": "In this project, I will develop binary classifier model to predict the flight will be on-time or late. I also run the performance metric to analyze the precision of the model.",
+    "featured": true,
+    "github": "https://github.com/haphantran/Python-Binary-classifier---Predict-flight-delay",
+    "id": "Projects_5ef2886b2066a0001775c445",
+    "title": "Predict on-time flight arrival using Azure Notebooks",
+    "url": "https://machinelearningnotebook-haphantran.notebooks.azure.com/j/notebooks/on-time%20flight%20arrival.ipynb",
+    "stack": [
+      {
+        "id": "5ef2886b2066a0001775c446",
+        "title": "machine learning"
+      },
+      {
+        "id": "5ef2886b2066a0001775c447",
+        "title": "classifier"
+      },
+      {
+        "id": "5ef2886b2066a0001775c448",
+        "title": "python"
+      },
+      {
+        "id": "5ef2886b2066a0001775c449",
+        "title": "azure"
+      },
+      {
+        "id": "5ef2886b2066a0001775c44a",
+        "title": "cloud"
+      }
+    ],
+    "image": "./images/project-predict-on-time-flight-arrival-using-azure-notebooks.jpg"
+  },
+  {
+    "description": "Using 2 datasets from Kaggle with information about applications listed on the 2 most popular mobile app stores, I cleaned any unwanted data, remove non-English app and standardize application name to remove duplication. Next, I analyze applications' rating by app category, and suggest some category that we can develop our app to be profitable.",
+    "featured": false,
+    "github": "https://github.com/haphantran/datascience_dataquest/blob/master/Project1-%20Analyze%20Apple%20store%20and%20Google%20Play%20store%20application.ipynb",
+    "id": "Projects_5ef288a72066a0001775c452",
+    "title": "Profitable App Profiles on App Store and Google Play Store using Python",
+    "url": "https://colab.research.google.com/github/haphantran/datascience_dataquest/blob/master/Project1-%20Analyze%20Apple%20store%20and%20Google%20Play%20store%20application.ipynb",
+    "stack": [
+      {
+        "id": "5ef288a72066a0001775c453",
+        "title": "python"
+      },
+      {
+        "id": "5ef288a72066a0001775c454",
+        "title": "data science"
+      },
+      {
+        "id": "5ef288a72066a0001775c455",
+        "title": "data analysis"
+      },
+      {
+        "id": "5ef288a72066a0001775c456",
+        "title": "data cleaning"
+      }
+    ],
+    "image": "./images/project-profitable-app-profiles-on-app-store-and-google-play-store-u.png"
+  },
+  {
+    "description": "In this project, I developed a web application for a fictional clothing store called Rainbow using React",
+    "featured": true,
+    "github": "https://github.com/haphantran/rainbow-store",
+    "id": "Projects_5ef3ffc50f5a6300176d4e59",
+    "title": "Clothing store web application",
+    "url": "https://rainbow-store.herokuapp.com/",
+    "stack": [
+      {
+        "id": "5ef3ffc50f5a6300176d4e5a",
+        "title": "React"
+      },
+      {
+        "id": "5ef3ffc50f5a6300176d4e5b",
+        "title": "redux"
+      },
+      {
+        "id": "5ef3ffc50f5a6300176d4e5c",
+        "title": "GraphQL"
+      }
+    ],
+    "image": "./images/project-clothing-store-web-application.png"
+  },
+  {
+    "description": "Using Tableau to visualize a data set about amount of time spend on sleep among American age groups.",
+    "featured": true,
+    "github": null,
+    "id": "Projects_5ef400bb0f5a6300176d4e62",
+    "title": "Tableau - Sleepless in America",
+    "url": "https://public.tableau.com/profile/haphan.tran#!/vizhome/SleeplessinAmerica-HaPhanTran/Dashboard1",
+    "stack": [
+      {
+        "id": "5ef400bb0f5a6300176d4e63",
+        "title": "Tableau"
+      },
+      {
+        "id": "5ef400bb0f5a6300176d4e64",
+        "title": "Data visualization"
+      }
+    ],
+    "image": "./images/project-tableau-sleepless-in-america.png"
+  },
+  {
+    "description": "In this project, I built a Power BI report to analyze sale data from AdventureWorks sample dataset from Microsoft.",
+    "featured": false,
+    "github": null,
+    "id": "Projects_5f866542d2663d00179a6ad7",
+    "title": "Sales Exploration in Power BI - AdventureWorks Dataset",
+    "url": "https://app.powerbi.com/groups/me/reports/26edd3fe-054f-4f2e-9897-b0b27cb592dc?ctid=eb34f74a-58e7-4a8b-9e59-433e4c412757",
+    "stack": [
+      {
+        "id": "5f866542d2663d00179a6ad8",
+        "title": "BI"
+      },
+      {
+        "id": "5f866542d2663d00179a6ad9",
+        "title": "Data visualization"
+      }
+    ],
+    "image": "./images/project-sales-exploration-in-power-bi-adventureworks-dataset.png"
+  }
+]
